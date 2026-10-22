@@ -5,3 +5,8 @@ vendor/
 *.zip
 .phpcs.cache
 .phpunit.result.cache
+
+# Claude Code: the orientation cache is per-machine; worktrees and local settings are not source.
+.claude/.cache/
+.claude/worktrees/
+.claude/settings.local.json
